@@ -1,0 +1,11 @@
+{
+  "version": "0.7.0",
+  "notes": "KORDA 0.7.0",
+  "pub_date": "2026-12-10T02:13:57Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRd1JRRXEzOGg4VTFoZWZ4bTNmTjk4UTYzRmd2YVgwT3AzYk5QTEhOaWl4L2ZzOTBNUmt2YjlPL3dMSml6M3lxSGdjNHQvbkpoL2FENFY4Z08wc2ErOHBYK2ROZjZ3VUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY4ODI4CWZpbGU6S09SREEuYXBwLnRhci5negl2ZXJzaW9uOjAuNy4wCi9HaEUxdU5aenhuOXkrM2sxK01TeWtXRXNNdVg0WTZJSiswQXlIUXVOZ0N0ZnlPUHlBK25jRm9uYnRxSElOc1RYanMydmxmejgzcnIrRUZVMDg4bUNBPT0K",
+      "url": "https://github.com/bajandoc-cpu/m0tech-updates/releases/download/korda-v0.7.0/KORDA_0.7.0_aarch64.app.tar.gz"
+    }
+  }
+}
